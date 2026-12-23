@@ -1,0 +1,1 @@
+{"per_class_f1_val": {"Benign": 0.88455, "DDoS": 0.71881, "DoS": 0.69148, "MQTT": 0.985, "Recon": 0.94576, "Spoofing": 0.75652}, "per_class_f1_test": {"Benign": 0.91659, "DDoS": 0.75152, "DoS": 0.50345, "MQTT": 0.98962, "Recon": 0.94461, "Spoofing": 0.33349}}

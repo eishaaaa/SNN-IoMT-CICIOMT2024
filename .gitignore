@@ -1,0 +1,7 @@
+*.zip
+*.csv
+*.parquet
+*.pt
+*.pth
+__pycache__/
+venv/

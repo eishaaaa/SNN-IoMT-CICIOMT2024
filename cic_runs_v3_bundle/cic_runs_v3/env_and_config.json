@@ -1,0 +1,87 @@
+{
+  "cfg": {
+    "SMOKE": false,
+    "FINAL": true,
+    "PHASES": [
+      "A",
+      "B",
+      "C"
+    ],
+    "SEEDS": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "T_GRID": [
+      1,
+      2,
+      4
+    ],
+    "CAL_FRACTION": 0.1,
+    "TARGET_FPR": 0.01,
+    "E_MAC8_PJ": 0.23,
+    "E_AC8_PJ": 0.03,
+    "DATA_ROOT": "/tmp/cic_split",
+    "MERGED_ROOT": "/kaggle/input",
+    "DOWNLOAD_URL": null,
+    "DOWNLOAD_FROM_CIC": false,
+    "CIC_BASE_URL": "https://cicresearch.ca/IOTDataset/CICIoMT2024/",
+    "DATA_SEED": 1234,
+    "TRAIN_CAP_PER_CLASS": 20000,
+    "VAL_CAP_PER_CLASS": 5000,
+    "TEST_CAP_PER_CLASS": null,
+    "VAL_FRACTION": 0.15,
+    "VAL_GAP": 0.02,
+    "CLASS_WEIGHT_POWER": 0.5,
+    "T": 10,
+    "HIDDEN": [
+      128,
+      64
+    ],
+    "BATCH": 1024,
+    "LR": 0.002,
+    "WD": 0.0001,
+    "MAX_EPOCHS": 15,
+    "PATIENCE": 3,
+    "SURR_ALPHA": 2.0,
+    "LAMBDA": 2.0,
+    "RATE_TARGET": 0.05,
+    "ADAPT_DECAY": 0.9,
+    "ADAPT_GAIN": 0.5,
+    "LAMBDA_GRID": [
+      0.0,
+      0.5,
+      2.0,
+      8.0,
+      32.0
+    ],
+    "GAIN_GRID": [
+      0.0,
+      0.1,
+      0.3,
+      0.6,
+      1.0
+    ],
+    "SENS_TASKS": [
+      "6class",
+      "19class"
+    ],
+    "E_MAC_PJ": 4.6,
+    "E_AC_PJ": 0.9,
+    "TIME_BUDGET_HOURS": 8.5
+  },
+  "env": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "device": "cuda",
+    "gpu": "Tesla T4",
+    "cuda": "13.0",
+    "numpy": "2.1.3",
+    "pandas": "2.3.3",
+    "sklearn": "1.6.1",
+    "xgboost": "3.4.1",
+    "snntorch": null
+  }
+}

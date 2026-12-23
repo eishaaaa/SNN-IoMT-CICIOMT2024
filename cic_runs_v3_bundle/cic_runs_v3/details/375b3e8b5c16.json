@@ -1,0 +1,1 @@
+{"per_class_f1_val": {"Benign": 0.91362, "Attack": 0.99318}, "per_class_f1_test": {"Benign": 0.95992, "Attack": 0.99903}}
